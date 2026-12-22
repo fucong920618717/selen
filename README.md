@@ -173,20 +173,42 @@ curl -x http://127.0.0.1:7897 https://ipinfo.io
 
 ## 📢 CONTACT US · 联系我们
 
-**需要服务或技术支持？欢迎联系 AIR Kxsw。**
+<p align="center">
+  欢迎联系 AIR Kxsw，获取服务信息与技术支持。
+</p>
 
-| 💬 微信联系 | ✈️ Telegram 频道 |
-|:---:|:---:|
-| ![AIR Kxsw 微信二维码](./assets/wechat-qr.webp) | [![Join Telegram](https://img.shields.io/badge/Join%20Telegram-立即加入-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Air_Kxsw) |
-| 扫码添加微信 | 服务公告 · 产品动态 |
-| 一对一咨询 · 技术支持 | 技术分享 · 最新资讯 |
-|  | [进入 AIR Kxsw 频道](https://t.me/Air_Kxsw) |
+<table align="center">
+<tr>
+<td align="center" width="50%">
+
+**💬 微信联系**
+
+<img src="./assets/wechat-qr.webp" width="110" alt="微信二维码">
+
+<sub>扫码添加 · 一对一咨询</sub>
+
+</td>
+<td align="center" width="50%">
+
+**✈️ Telegram 频道**
+
+<a href="https://t.me/Air_Kxsw">
+<img src="https://img.shields.io/badge/Join_Telegram-立即加入-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="加入 Telegram 频道">
+</a>
+
+<sub>公告 · 更新 · 技术分享</sub>
+
+[https://t.me/Air_Kxsw](https://t.me/Air_Kxsw)
+
+</td>
+</tr>
+</table>
 
 ---
 
 <p align="center">
   <b>AIR Kxsw</b><br>
-  NETWORK · RESIDENTIAL IP · AI SOLUTIONS<br><br>
+  NETWORK · RESIDENTIAL IP · AI SOLUTIONS<br>
   <sub>网络代理 · ISP 住宅 IP · AI 应用一站式服务</sub><br>
   <sub>请遵守所在地法律法规及相关平台服务条款。</sub>
 </p>
