@@ -133,121 +133,62 @@ curl -x http://127.0.0.1:7897 https://ipinfo.io
 
 参考：[原教程 imqixia/howtoisp](https://github.com/imqixia/howtoisp) · [mihomo dialer-proxy 文档](https://wiki.metacubex.one/en/config/proxies/dialer-proxy/) · [Clash Verge Rev 脚本文档](https://www.clashverge.dev/guide/script.html)
 
-
 ---
 
 # 🚀 AIR Kxsw
-
 ### NETWORK & AI SOLUTIONS
 
 **让网络连接更简单，让 AI 应用触手可及。**
 
 提供代理客户端、稳定机场订阅、纯净 ISP 住宅 IP，以及 Claude、ChatGPT、Sora、Grok 等 AI 应用一站式安装配置服务。
 
-\<p align="center">   \<a href="[https://t.me/Air_Kxsw](https://t.me/Air_Kxsw)">     \<img src="[https://img.shields.io/badge/Telegram-频道公告-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-频道公告-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)">   \</a>   \<img src="[https://img.shields.io/badge/Proxy-免费客户端-6366F1?style=for-the-badge](https://img.shields.io/badge/Proxy-免费客户端-6366F1?style=for-the-badge)">   \<img src="[https://img.shields.io/badge/ISP-Residential%20IP-16A085?style=for-the-badge](https://img.shields.io/badge/ISP-Residential%20IP-16A085?style=for-the-badge)">   \<img src="[https://img.shields.io/badge/AI-One%20Stop%20Service-8B5CF6?style=for-the-badge](https://img.shields.io/badge/AI-One%20Stop%20Service-8B5CF6?style=for-the-badge)"> \</p>
+[![Telegram 频道](https://img.shields.io/badge/Telegram-频道公告-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Air_Kxsw)
+![免费代理客户端](https://img.shields.io/badge/Proxy-免费客户端-6366F1?style=for-the-badge)
+![ISP Residential IP](https://img.shields.io/badge/ISP-Residential%20IP-16A085?style=for-the-badge)
+![AI Solutions](https://img.shields.io/badge/AI-One%20Stop%20Service-8B5CF6?style=for-the-badge)
 
 ---
 
 ## 🌐 OUR SERVICES · 服务项目
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+| 🌐 网络代理服务 | 🏠 ISP 住宅 IP |
+|:---|:---|
+| 提供常用网络代理工具及相关服务。 | 提供纯净 ISP 静态住宅 IP 相关服务。 |
+| - 🆓 免费代理客户端 | - 🏡 原生 ISP 住宅 IP |
+| - ⚡ 稳定机场订阅 | - 📍 日本静态住宅 IP |
+| - 🌍 多地区网络线路 | - 🔒 固定 IP 接入 |
+| - 🔧 客户端安装与配置 | - 🔗 代理链路搭建 |
+| - 🛠️ 节点调试与故障排查 | - 🔍 IP 质量与网络检测 |
 
-### 🌐 网络代理服务
-
-提供常用网络代理工具及相关服务。
-
-- 🆓 免费代理客户端
-- ⚡ 稳定机场订阅
-- 🌍 多地区网络线路
-- 🔧 客户端安装与配置
-- 🛠️ 节点调试与故障排查
-
-\</td>
-\<td width="50%" valign="top">
-
-### 🏠 ISP 住宅 IP
-
-提供纯净 ISP 静态住宅 IP 相关服务。
-
-- 🏡 原生 ISP 住宅 IP
-- 📍 日本静态住宅 IP
-- 🔒 固定 IP 接入
-- 🔗 代理链路搭建
-- 🔍 IP 质量与网络检测
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
-
-### 🤖 AI 应用服务
-
-主流 AI 应用安装、配置及使用指导。
-
-- Claude
-- ChatGPT
-- Sora
-- Grok
-- 更多 AI 应用持续更新
-
-\</td>
-\<td width="50%" valign="top">
-
-### ⚙️ 技术支持服务
-
-从入门安装到进阶环境搭建。
-
-- 💻 代理客户端安装
-- 🔧 机场订阅配置
-- 🌐 网络环境搭建
-- 🔗 代理链路优化
-- 🤝 一对一技术支持
-
-\</td>
-\</tr>
-\</table>
+| 🤖 AI 应用服务 | ⚙️ 技术支持服务 |
+|:---|:---|
+| 主流 AI 应用安装、配置及使用指导。 | 从入门安装到进阶环境搭建。 |
+| - Claude | - 💻 代理客户端安装 |
+| - ChatGPT | - 🔧 机场订阅配置 |
+| - Sora | - 🌐 网络环境搭建 |
+| - Grok | - 🔗 代理链路优化 |
+| - 更多 AI 应用持续更新 | - 🤝 一对一技术支持 |
 
 ---
 
 ## 📢 CONTACT US · 联系我们
 
-\<p align="center">
-&#x20; \<b>需要服务或技术支持？欢迎联系 AIR Kxsw。\</b>
-\</p>
+**需要服务或技术支持？欢迎联系 AIR Kxsw。**
 
-\<table align="center">
-\<tr>
-\<td align="center" width="50%">
-
-### 💬 微信联系
-
-\<img src="./assets/wechat-qr.webp" width="180" alt="AIR Kxsw 微信二维码">
-
-扫码添加微信
-
-一对一咨询 · 技术支持
-
-\</td>
-\<td align="center" width="50%">
-
-### ✈️ Telegram 频道
-
-\<a href="[https://t.me/Air_Kxsw](https://t.me/Air_Kxsw)">   \<img src="[https://img.shields.io/badge/Join%20Telegram-立即加入-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Join%20Telegram-立即加入-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)"> \</a>
-
-服务公告 · 产品动态
-
-技术分享 · 最新资讯
-
-\<a href="[https://t.me/Air_Kxsw](https://t.me/Air_Kxsw)">进入 AIR Kxsw 频道\</a>
-
-\</td>
-\</tr>
-\</table>
+| 💬 微信联系 | ✈️ Telegram 频道 |
+|:---:|:---:|
+| ![AIR Kxsw 微信二维码](./assets/wechat-qr.webp) | [![Join Telegram](https://img.shields.io/badge/Join%20Telegram-立即加入-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Air_Kxsw) |
+| 扫码添加微信 | 服务公告 · 产品动态 |
+| 一对一咨询 · 技术支持 | 技术分享 · 最新资讯 |
+|  | [进入 AIR Kxsw 频道](https://t.me/Air_Kxsw) |
 
 ---
 
-\<p align="center">   \<b>AIR Kxsw\</b>   \<br>   NETWORK · RESIDENTIAL IP · AI SOLUTIONS   \<br>\<br>   \<sub>网络代理 · ISP 住宅 IP · AI 应用一站式服务\</sub>   \<br>   \<sub>请遵守所在地法律法规及相关平台服务条款。\</sub> \</p>
+<p align="center">
+  <b>AIR Kxsw</b><br>
+  NETWORK · RESIDENTIAL IP · AI SOLUTIONS<br><br>
+  <sub>网络代理 · ISP 住宅 IP · AI 应用一站式服务</sub><br>
+  <sub>请遵守所在地法律法规及相关平台服务条款。</sub>
+</p>
 
 ---
