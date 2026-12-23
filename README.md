@@ -83,6 +83,20 @@ function main(config) {
     ]);
     config.rules = [...mine, ...(config.rules || [])];
   }
+    config.dns = {
+    enable: true,
+    ipv6: false,
+    "enhanced-mode": "fake-ip",
+    "fake-ip-range": "198.18.0.1/16",
+    "fake-ip-filter": ["*.lan", "*.local", "+.msftconnecttest.com", "+.msftncsi.com"],
+    "respect-rules": true,
+    "default-nameserver": ["223.5.5.5", "119.29.29.29"],
+    "proxy-server-nameserver": ["https://doh.pub/dns-query", "https://dns.alidns.com/dns-query"],
+    nameserver: ["https://1.1.1.1/dns-query", "https://8.8.8.8/dns-query"],
+    "nameserver-policy": {
+      "geosite:private,cn": ["https://doh.pub/dns-query", "https://dns.alidns.com/dns-query"],
+    },
+  };
   return config;
 }
 ```
