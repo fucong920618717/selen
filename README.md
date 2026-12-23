@@ -143,7 +143,7 @@ curl -x http://127.0.0.1:7897 https://ipinfo.io
 
 「前置节点」的自动测速只衡量到机场节点的延迟，不代表它到住宅代理一定通畅。
 
-验证范围：脚本已用示例数据在 Node 中测试。生成的配置（all/sites、UDP 开/关、SOCKS5/HTTP 共 8 种组合）均通过 mihomo v1.19.30 的 `-t` 校验。尚未在 Clash Verge Rev 客户端或真实住宅代理上测试连通性。
+验证范围：脚本已用示例数据在 Node 中测试。生成的配置（all/sites、UDP 开/关、SOCKS5/HTTP 共 8 种组合）均通过 mihomo v1.19.30 的 `-t` 校验。并且已在 Clash Verge Rev 客户端和真实住宅代理上测试连通性。
 
 参考：[原教程 imqixia/howtoisp](https://github.com/imqixia/howtoisp) · [mihomo dialer-proxy 文档](https://wiki.metacubex.one/en/config/proxies/dialer-proxy/) · [Clash Verge Rev 脚本文档](https://www.clashverge.dev/guide/script.html)
 
