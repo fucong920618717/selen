@@ -1,4 +1,4 @@
-# Clash Verge 链式代理配置静态住宅 IP 教程（扩展脚本）
+# Clash Verge 链式代理配置静态住宅 IP（扩展脚本）
 
 2026年12月22日 · @Selen
 
